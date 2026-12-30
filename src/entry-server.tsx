@@ -57,6 +57,12 @@ export const routes: PrerenderRoute[] = [
     title: "Contact | Kishan Vavdara",
     description: "How to get in touch with Kishan Vavdara.",
   },
+  {
+    path: "/pragma-visualizer",
+    title: "PRAGMA Visualizer | Kishan Vavdara",
+    description:
+      "Interactive explainer of PRAGMA, Revolut's foundation model for banking events: tokens, the profile, event and history encoders, soft-log time, RoPE and the prediction head, with a small model running live in the browser.",
+  },
   ...blogPosts.map((post) => ({
     path: `/blog/${post.id}`,
     title: `${post.title} | Kishan Vavdara`,
