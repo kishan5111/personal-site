@@ -17,6 +17,7 @@ import BlogPost from "./pages/BlogPost";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 import CompetitionDetail from "./pages/CompetitionDetail";
+import PragmaVisualizer from "./pages/PragmaVisualizer";
 
 const queryClient = new QueryClient();
 
@@ -33,6 +34,7 @@ export const AppRoutes = () => (
         <Route path="/blog/draft" element={<BlogDraftPreview />} />
         <Route path="/blog/:id" element={<BlogPost />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/pragma-visualizer" element={<PragmaVisualizer />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </div>
